@@ -1,1 +1,1 @@
-Welcome to the unn_grouponce wiki!
+![](https://raw.githubusercontent.com/unngrouponce/unn_grouponce/master/docs/Update/Kulikov/data/cat.jpg)
