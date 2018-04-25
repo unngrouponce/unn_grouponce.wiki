@@ -71,3 +71,53 @@
 ## MathematicialSearchPoint10
 ## MathematicialSearchPoint11
 
+
+# Plant
+```java
+@startuml
+interface IAnalysis{
+void addImageAnalysis (Data.Image image)
+List<IMathematical> getCore()
+}
+interface ICalculated{
+
+}
+interface IChangeImage
+interface IElimination
+interface IMathematical
+
+class Analysis
+class Calculated
+class ChangeImage
+class Elimination
+package kernels{
+class MathematicialSearchPoint
+class MathematicialSearchPoint1
+class MathematicialSearchPoint2
+class MathematicialSearchPoint3
+class MathematicialSearchPoint4
+class MathematicialSearchPoint5
+class MathematicialSearchPoint6
+class MathematicialSearchPoint7
+class MathematicialSearchPoint8
+class MathematicialSearchPoint9
+class MathematicialSearchPoint10
+class MathematicialSearchPoint11
+}
+IMathematical<|--MathematicialSearchPoint 
+IMathematical<|--MathematicialSearchPoint1
+IMathematical<|--MathematicialSearchPoint2
+IMathematical<|--MathematicialSearchPoint3
+IMathematical<|--MathematicialSearchPoint4
+IMathematical<|--MathematicialSearchPoint5
+IMathematical<|--MathematicialSearchPoint6
+IMathematical<|--MathematicialSearchPoint7
+IMathematical<|--MathematicialSearchPoint8
+IMathematical<|--MathematicialSearchPoint9
+IMathematical<|--MathematicialSearchPoint10
+IMathematical<|--MathematicialSearchPoint11
+IElimination<|--Elimination
+IAnalysis<|--Analysis
+ICalculated<|--Calculated
+IChangeImage<|--ChangeImage
+@enduml
