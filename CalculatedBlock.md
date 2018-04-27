@@ -8,31 +8,36 @@
 |List&lt;IMathematical> |getCore||Получить ядра для каждой точки|
 ## ICalculated
 ### Методы
-|Тип|Имя|Описание|
-|---|---|---|
-|void| | | 
+|Тип|Имя|Параметры|Описание|
+|---|---|---|---|
+|void |createdBeginSolution||Создать начальное решение | 
+|void |clarifySolution|(Image image)|Уточнить решение|
+|void |clarifySolution|(Data.Image image, List&lt:IMathematical> coreGoodPoint, List<Data.Point> goodPoint)||
+| void |clarifySolution|(Data.Image image, List<Data.Point> goodPoint)||
+|Solution| getSolution|||
 
 
 ## IChangeImage
    методы
 ### Методы
-|Тип|Имя|Описание|
-|---|---|---|
-|void| | | 
+|Тип|Имя|Параметры|Описание|
+|---|---|---|---|
+|Bitmap| translateToMonochrome|(Bitmap image)|Перевод изображения в монохром | 
 
 ## IElimination
    методы
 ### Методы
-|Тип|Имя|Описание|
-|---|---|---|
-|void| | | 
+|Тип|Имя|Параметры|Описание|
+|---|---|---|---|
+| void |calculateGradientImage|(Image image)|Подсчитать градиенты на картинке | 
+|List&lt;Data.Point> |getSolution||Получить "хорошие" точки|
 
 ## IMathematical
    методы
 ### Методы
-|Тип|Имя|Описание|
-|---|---|---|
-|void| | | 
+|Тип|Имя|Параметры|Описание|
+|---|---|---|---|
+| void| setImage|(Bitmap image)| | 
 
 # Классы
 ## Analysis
