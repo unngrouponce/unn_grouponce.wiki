@@ -37,7 +37,10 @@
 ### Методы
 |Тип|Имя|Параметры|Описание|
 |---|---|---|---|
-| void| setImage|(Bitmap image)| | 
+| void| setImage|(Bitmap image)| |
+|double |gradientAtPoint|(int x, int y)||
+| void |setDeltaThreshold|(double threshold)||
+|double |getDeltaThreshold|||
 
 # Классы
 ## Analysis
